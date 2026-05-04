@@ -1,0 +1,69 @@
+IDE Name--> Antigravity
+Time-45 mins
+The AI=cluade opus 4.6
+
+prompt sequency-->
+
+prompt1
+
+Act as a senior MERN stack developer with 20 years of experience.
+Build a complete full-stack Employee Management Application that is fully functional, clean, and production-ready, within minimal time.
+
+🔹 Backend Requirements:
+Use Node.js + Express
+Use MongoDB (MongoDB Atlas preferred)
+Use Mongoose for database interaction
+MUST use .env file for configuration (PORT, MONGO_URI)
+Follow MVC architecture (models, controllers, routes)
+API Routes:
+POST /login → Validate hardcoded credentials:
+username: admin
+password: admin123
+POST /employees → Add employee to MongoDB
+GET /employees → Fetch all employees from MongoDB
+GET /mock-employees → Fetch data from:
+https://jsonplaceholder.typicode.com/users
+
+and send it to frontend
+Database collection name: employees
+🔹 Frontend Requirements:
+Use React (Vite)
+Use React Router
+Use fetch API for backend communication
+Pages:
+Login Page
+Simple form
+On success → redirect to Dashboard
+Add Employee Page
+Form with: Name, Email, Department
+Submit → save to backend
+View Employees Page
+Display employees in table
+Columns: Name, Email, Department
+Mock API Page
+Fetch mock users
+Display all fields in a scrollable table
+🔹 UI / UX Requirements:
+UI must be clean, minimal, and responsive
+Use modern layout (flex/grid)
+Add smooth transitions and hover effects
+Navigation should feel seamless (no page flicker)
+Use simple color palette (light, professional look)
+Tables and forms should be neat and readable
+🔹 Additional Constraints:
+MUST use .env for sensitive data (no hardcoding Mongo URI)
+Code must be modular, clean, and well-structured
+Avoid unnecessary complexity
+Ensure everything works end-to-end (no broken flows)
+🔹 Output Requirements:
+Provide full project code (backend + frontend)
+Include proper folder structure
+Ensure project runs without errors
+Keep implementation fast and interview-friendly
+
+
+prompt2-->
+in mock api we have lot columns but in add employess we only have name email
+ role make sure thethe mock and real data have same columns
+
+  and also remove the dashboard page
