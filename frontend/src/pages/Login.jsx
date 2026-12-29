@@ -8,6 +8,7 @@ function Login({ onLogin }) {
   const [password, setPassword] = useState("");
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
+  const [showCredentials, setShowCredentials] = useState(false);
   const navigate = useNavigate();
 
   const handleSubmit = async (e) => {
@@ -44,6 +45,20 @@ function Login({ onLogin }) {
           <div className="brand-logo">👥</div>
           <h1>Welcome Back</h1>
           <p>Sign in to Employee Manager</p>
+          <button
+            type="button"
+            className="credentials-toggle"
+            aria-expanded={showCredentials}
+            onClick={() => setShowCredentials((shown) => !shown)}
+          >
+            {showCredentials ? "Hide credentials" : "Get credentials"}
+          </button>
+          {showCredentials && (
+            <div className="demo-credentials" role="status">
+              <div><strong>Username</strong><span>admin</span></div>
+              <div><strong>Password</strong><span>admin123</span></div>
+            </div>
+          )}
         </div>
 
         {error && <div className="alert alert-danger">⚠️ {error}</div>}
